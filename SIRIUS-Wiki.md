@@ -1,4 +1,4 @@
-# Welcome to the SIRIUS wiki!
+Welcome to the SIRIUS wiki!
 
 ### Documentation
 * SIRIUS manual
