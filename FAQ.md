@@ -9,5 +9,5 @@ Probably, deleting the JAVA\_HOME environment variable will solve the problem, s
 PATH variable above.
 
 
-#### I want to run SIRIUS on Windows~XP!
-Don't. Running Windows~XP on a computer connected to the internet is a security hazzard.
+#### I want to run SIRIUS on Windows XP!
+Don't. Running Windows XP on a computer connected to the internet is a security hazzard.
