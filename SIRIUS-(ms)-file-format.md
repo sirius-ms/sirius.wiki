@@ -19,7 +19,7 @@ It would be great if the webservice would give the standard outputstream and the
 `>formula C35H46O6 `    
 
 
-> optional, usually unknown.
+> optional, usually unknown.       
 > **TODO Multiple comma separated formulas should be possible to shrink search space (e.g. special DB).**
 
 `>instrumentation Unknown (LCMS)`    
@@ -36,7 +36,7 @@ It would be great if the webservice would give the standard outputstream and the
 > If not set, standard parameters are used. In the Sirius-openMS-Adapter you don’t have to 
 > consider all of them. But we might use them, if someone runs Sirius independent and 
 > computes trees on your cluster.
-> currently not all of them are read from file, but we are working on it
+> currently not all of them are read from file, but we are working on it    
 > **TODO some of these parameters (like auto-charge) are currently only set globally. Hence, we will need a couple of new annotations for our Ms2Experiments?**
 
 `>profile qtof`    
@@ -80,7 +80,7 @@ It would be great if the webservice would give the standard outputstream and the
 > please, don’t apply a baseline but give to us all the peaks.
 > 
 > The following part will contain the ‘normal’ MS1 and MS2 spectra. Each >ms1 corresponds to the following >ms2 . Having these spectra additionally to the >ms1merged and >ms2merged is still important. We will use them to 1. flag chimeric spectra (we see multiple compound peaks in the MS1 isolation window), which seems to be happening quite frequent; 2. learn the proper isolation filter.
->  in principle, you can also limit the number of spectra to the, let’s say, 5 most intense MS2 (and their corresponding MS2); or just output all of them.
+>  in principle, you can also limit the number of spectra to the, let’s say, 5 most intense MS2 (and their corresponding MS2); or just output all of them.    
 > **TODO we could also propose to only save a +-10Da window for the MS1 ? or will this we a problem in the future if we look for isotopes of adduct, multiple charged compounds etc. in the spectrum?**
 
 `>ms1peaks`    
