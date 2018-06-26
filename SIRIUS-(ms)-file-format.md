@@ -14,7 +14,7 @@ It would be great if the webservice would give the standard outputstream and the
 `>ionization [M + ?]+`    
 
 > **TODO: support multiple ions (see cli parameter)? E.g. [M+H]+,[M+Na]+. What about probabilities? Lets say:**     
-> `>ionization [M + ?]+[M+H]+ (0.75), [M+Na]+ (0.1), ...`
+> `>ionization [M+H]+ (0.75), [M+Na]+ (0.1), ...`
 
 `>formula C35H46O6 `    
 
