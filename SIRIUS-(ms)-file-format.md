@@ -25,8 +25,10 @@ It would be great if the webservice would give the standard outputstream and the
 
 `>instrumentation Unknown (LCMS)`    
 `>source file:/home/dir/my_input_file.mgf`    
-`>index 999`    
+`>index 999`
+    
 > hash signs are additional comments/information. Hence, not really important
+
 `#FILENAME 140221_ME_14_11.mzML`    
 `#SCANS 3216`    
 
@@ -69,16 +71,14 @@ It would be great if the webservice would give the standard outputstream and the
 
 
 > if you have a very clever way in openMS to merge multiple MS2 into a single one, you 
-> could provide us with a merged MS2 e.g. >ms2merged
+> could provide us with a merged MS2 e.g. `>ms2merged`
 > else, we’ll take all the given MS2 and merge on our own.
-> >ms2merged
-> ….
-> …
-> ...
 
-
-
-
+`>ms2merged`    
+ `...`    
+ `...`    
+ `...`    
+    
 > please, don’t apply a baseline but give to us all the peaks.
 > 
 > The following part will contain the ‘normal’ MS1 and MS2 spectra. Each >ms1 corresponds to the following >ms2 . Having these spectra additionally to the >ms1merged and >ms2merged is still important. We will use them to 1. flag chimeric spectra (we see multiple compound peaks in the MS1 isolation window), which seems to be happening quite frequent; 2. learn the proper isolation filter.
