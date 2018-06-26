@@ -37,7 +37,7 @@
 `>profile qtof`    
 `>elements CHNOP[2]S[5]ClF`    
 `>no-recalibration`    
-`>candidates 100 > number of candidates`    
+`>candidates 100`    
 `>ppm-max 10`    
 `>ppm-max-ms2 20`    
 `>compound-timeout 100 `    
