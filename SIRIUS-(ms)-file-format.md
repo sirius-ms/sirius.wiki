@@ -378,7 +378,7 @@ It would be great if the webservice would give the standard outputstream and the
 `984.1434936523438 25304.04296875`    
 
 
-> ms2 spectra can also be annotated with their collision energy, instead of using >ms2.
+> ms2 spectra can also be annotated with their collision energy, instead of using `>ms2.`
 > currently we don’t use this information, but might use it in the future.
 
 
