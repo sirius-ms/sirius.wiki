@@ -1,8 +1,4 @@
-**Not to forget:**
-It would be great if the openMS Sirius-Adapter could also directly output the ms File. This is important because the Sirius-Adapter is not as flexible as the independent Sirius. Especially for our collaborators and beta testers in San Diego.
-
-How are messages from FT computation passed back to the user?
-It would be great if the webservice would give the standard outputstream and the error outputstream back to the client, so that the reporting of a cloud job is identical to a local job.
+**THIS IS WORK IN PROGRESS AND NO OFFICIAL DOCUMENTATION.**
 
 
 ### My perfect ms File
@@ -37,7 +33,6 @@ It would be great if the webservice would give the standard outputstream and the
 > consider all of them. But we might use them, if someone runs Sirius independent and 
 > computes trees on your cluster.
 > currently not all of them are read from file, but we are working on it    
-> **TODO some of these parameters (like auto-charge) are currently only set globally. Hence, we will need a couple of new annotations for our Ms2Experiments?**
 
 `>profile qtof`    
 `>elements CHNOP[2]S[5]ClF`    
@@ -47,7 +42,6 @@ It would be great if the webservice would give the standard outputstream and the
 `>ppm-max-ms2 20`    
 `>compound-timeout 100 `    
 `>tree-timeout 10 `    
-> we should allow the user to specify timeouts
 
 
 > this is a MS1 which only contains the “feature” or all peaks correlated with the precursor 
@@ -79,27 +73,10 @@ It would be great if the webservice would give the standard outputstream and the
     
 > please, don’t apply a baseline but give to us all the peaks.
 > 
-> The following part will contain the ‘normal’ MS1 and MS2 spectra. Each >ms1 corresponds to the following >ms2 . Having these spectra additionally to the >ms1merged and >ms2merged is still important. We will use them to 1. flag chimeric spectra (we see multiple compound peaks in the MS1 isolation window), which seems to be happening quite frequent; 2. learn the proper isolation filter.
->  in principle, you can also limit the number of spectra to the, let’s say, 5 most intense MS2 (and their corresponding MS2); or just output all of them.    
-> **TODO we could also propose to only save a +-10Da window for the MS1 ? or will this we a problem in the future if we look for isotopes of adduct, multiple charged compounds etc. in the spectrum?**
+> The following part will contain the ‘normal’ MS1 and MS2 spectra. Each >ms1 corresponds to the following >ms2 . Having these spectra additionally to the >ms1merged and >ms2merged is **still important**. We will use them to 1. flag chimeric spectra (we see multiple compound peaks in the MS1 isolation window), which seems to be happening quite frequent; 2. learn the proper isolation filter.
+>  For the moment, you can probably limit the number of spectra to the, let’s say, 5-10 most intense MS2 (and their corresponding MS1).   
 
 `>ms1peaks`    
-`155.12855529785156 35773.0078125`    
-`158.96315002441406 67671.8046875`    
-`166.18560791015625 22055.21484375`    
-`167.8107452392578 22815.123046875`    
-`172.21275329589844 25556.173828125`    
-`178.8202362060547 20291.458984375`    
-`179.87478637695312 19597.861328125`    
-`185.1149139404297 34263.2734375`    
-`196.47152709960938 36539.140625`    
-`196.53294372558594 24470.169921875`    
-`197.99224853515625 21108.248046875`    
-`200.60638427734375 58351.0546875`    
-`203.75970458984375 23894.873046875`    
-`203.8916473388672 23823.666015625`    
-`205.7903289794922 21816.11328125`    
-`207.70774841308594 26930.583984375`    
 `210.9044647216797 33143.015625`    
 `217.73321533203125 21267.84375`    
 `223.0562286376953 24709.314453125`    
@@ -199,23 +176,7 @@ It would be great if the webservice would give the standard outputstream and the
 `773.2342529296875 23687.755859375`    
 `817.3745727539062 157266.625`    
 `818.382080078125 50265.109375`    
-`819.3826293945312 30515.111328125`    
-`824.2251586914062 24929.927734375`    
-`824.3861083984375 23247.564453125`    
-`829.3723754882812 86566.484375`    
-`830.3841552734375 50212.984375`    
-`831.3342895507812 56909.2578125`    
-`866.4161987304688 44351.9609375`    
-`869.5952758789062 22441.080078125`    
-`896.3794555664062 43341.140625`    
-`897.4146728515625 33602.484375`    
-`902.7612915039062 37108.96875`    
-`926.0367431640625 45518.5859375`    
-`946.7142944335938 25381.138671875`    
-`955.1796875 27676.505859375`    
-`963.2505493164062 89082.015625`    
-`969.447998046875 26054.072265625`    
-`986.5861206054688 25099.818359375`    
+
 
 
 `>ms2peaks`    
@@ -253,24 +214,6 @@ It would be great if the webservice would give the standard outputstream and the
 
 
 `>ms1peaks`    
-`153.11300659179688 41636.8515625`    
-`155.12855529785156 32506.28515625`    
-`157.72618103027344 22661.32421875`    
-`158.96389770507812 63788.03515625`    
-`160.34890747070312 23346.921875`    
-`162.250732421875 24001.42578125`    
-`169.3490447998047 21097.32421875`    
-`169.71435546875 19706.11328125`    
-`169.9761505126953 20607.56640625`    
-`171.57664489746094 22695.796875`    
-`172.2990264892578 30327.0390625`    
-`182.33352661132812 23805.09375`    
-`183.18211364746094 24906.05859375`    
-`193.94061279296875 19553.80859375`    
-`195.03514099121094 28247.34765625`    
-`196.47048950195312 33598.74609375`    
-`200.60745239257812 64992.58984375`    
-`202.27650451660156 23134.98046875`    
 `203.6443634033203 21207.671875`    
 `211.57615661621094 23593.67578125`    
 `212.39366149902344 23243.3125`    
@@ -358,24 +301,7 @@ It would be great if the webservice would give the standard outputstream and the
 `700.0458984375 23455.75`    
 `736.328125 24608.2421875`    
 `765.3093872070312 26962.89453125`    
-`802.4219360351562 27930.0390625`    
-`804.4010009765625 36423.4453125`    
-`815.4002685546875 23113.5703125`    
-`830.501708984375 23686.453125`    
-`853.3731689453125 51172.5546875`    
-`854.3819580078125 37064.625`    
-`862.4404907226562 22955.1875`    
-`866.483642578125 35123.55859375`    
-`867.8441772460938 24615.484375`    
-`919.3753662109375 175110.46875`    
-`920.3768310546875 61857.10546875`    
-`926.0580444335938 56379.52734375`    
-`935.3488159179688 34537.21484375`    
-`963.2505493164062 54822.53125`    
-`963.2957153320312 38394.8828125`    
-`983.3623657226562 32386.3359375`    
-`983.4322509765625 24993.80859375`    
-`984.1434936523438 25304.04296875`    
+`802.4219360351562 27930.0390625`      
 
 
 > ms2 spectra can also be annotated with their collision energy, instead of using `>ms2.`
