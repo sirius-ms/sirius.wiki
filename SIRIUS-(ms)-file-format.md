@@ -20,7 +20,6 @@
 
 `>instrumentation Unknown (LCMS)`    
 `>source file:/home/dir/my_input_file.mgf`    
-`>index 999`
     
 > hash signs are additional comments/information. Hence, not really important
 
